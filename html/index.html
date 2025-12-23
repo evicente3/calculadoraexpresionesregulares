@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora CGI</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <h1>Calculadora con CGI</h1>
+
+   <form action="/cgi-bin/calc.py" method="get">
+    <label for="expr">Expresión:</label>
+    <input type="text" id="expr" name="expr"
+           placeholder="Ej: 12+(34*7/(6-8))-1 ">
+    <button type="submit">Calcular</button>
+</form>
+
+</body>
+</html>
